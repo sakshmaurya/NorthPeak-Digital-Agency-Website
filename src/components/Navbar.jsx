@@ -71,16 +71,10 @@ to-purple-600
 >
 
 <img
-src="/logo.jpg"
-alt="NorthPeak Digital"
-className="
-h-10
-w-10
-sm:h-12
-sm:w-12
-rounded-xl
-object-cover
-"
+  src="/logo.webp"
+  alt="NorthPeak Digital Logo"
+  width="40"
+  height="40"
 />
 
 </div>

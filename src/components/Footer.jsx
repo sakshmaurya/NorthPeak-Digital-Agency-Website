@@ -1,17 +1,18 @@
 import {
-  FaFacebookF,
-  FaInstagram,
-  FaLinkedinIn,
-  FaGithub,
-} from "react-icons/fa6";
-
-import {
   Mail,
   Phone,
   MapPin,
   ArrowUp,
   Send,
 } from "lucide-react";
+
+import {
+  FaFacebookF,
+  FaInstagram,
+  FaLinkedinIn,
+  FaGithub,
+} from "react-icons/fa6";
+
 
 export default function Footer() {
   return (
